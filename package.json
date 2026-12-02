@@ -1,0 +1,17 @@
+
+{
+  "name": "sample_notesapp",
+  "version": "1.0.0",
+  "description": "Notes Application using Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "notes",
+    "http"
+  ],
+  "author": "Student",
+  "license": "ISC"
+}
